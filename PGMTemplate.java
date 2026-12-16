@@ -1,12 +1,10 @@
 import java.util.Arrays;
 
 /**
- * 문제 이름:
- * 난이도: Level
- * 정확성:
- * 효율성:
- * 합계:  / 100.0
- * 링크:
+ * 문제 이름(난이도) :
+ * 시간 :
+ * 메모리:
+ * 링크 :
  */
 class PGMTemplate {
     public static void main(String[] args) {
