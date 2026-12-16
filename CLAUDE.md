@@ -65,17 +65,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Javadoc 헤더 컨벤션
 
-**프로그래머스** — 문제 이름, 난이도, 정확성/효율성 점수(효율성 채점이 있으면 그 수치를 기입), 링크:
+**프로그래머스** — 문제 이름(난이도), 시간, 메모리, 링크 (`programmers/README.md`와 동일):
 ```java
 /**
- * 문제 이름: 완주하지 못한 선수
- * 난이도: Level 1
- * 정확성: 59.3
- * 효율성: 0.0
- * 합계: 59.3 / 100.0
- * 링크: https://school.programmers.co.kr/learn/courses/30/lessons/42576
+ * 문제 이름(난이도) : 두 수의 합(LV0)
+ * 시간 : 0.02ms
+ * 메모리: 77MB
+ * 링크 : https://school.programmers.co.kr/learn/courses/30/lessons/120802
  */
 ```
+
+- 가장 마지막 테스트 케이스의 내용을 입력
+- 정확성, 효율성 2개가 존재할 경우 `효율성`에 대한 내용으로 기입
 
 **백준/기타** — 문제 링크와 문제 설명 본문을 주석으로 남기는 경우가 많음.
 
