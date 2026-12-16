@@ -19,25 +19,25 @@ public class PGM120808 {
 class Solution {
 	public int[] solution(int numer1, int denom1, int numer2, int denom2) {
 		// 분모 최소공배수 구하기 = 두 수의 곱 / 최대공약수
-		int commonDenum = denom1 * denom2 / gcd(denom1, denom2);
+		int commonDenom = denom1 * denom2 / gcd(denom1, denom2);
 
 		// 분자 더하기
 		int multiple = 0;
 
-		multiple = commonDenum / denom1;
+		multiple = commonDenom / denom1;
 		int multiNumer1 = multiple * numer1;
 
-		multiple = commonDenum / denom2;
+		multiple = commonDenom / denom2;
 		int multiNumer2 = multiple * numer2;
 
 		int multiNumerSum = multiNumer1 + multiNumer2;
 
 		// 약분하기
-		int resultGcd = gcd(commonDenum, multiNumerSum);
+		int resultGcd = gcd(commonDenom, multiNumerSum);
 		int resultNumer = multiNumerSum / resultGcd;
-		int resultDenum = commonDenum / resultGcd;
+		int resultDenom = commonDenom / resultGcd;
 
-		int[] answer = { resultNumer, resultDenum };
+		int[] answer = { resultNumer, resultDenom };
 		return answer;
 	}
 
