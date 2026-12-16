@@ -3,7 +3,10 @@ package beginner;
 import java.util.Arrays;
 
 /**
- * https://school.programmers.co.kr/learn/courses/30/lessons/120808
+ * [난이도]문제 이름 : [LV0]분수의 덧셈
+ * 시간 : 0.01ms
+ * 메모리: 81.7MB
+ * 링크 : https://school.programmers.co.kr/learn/courses/30/lessons/120808
  */
 public class PGM120808 {
 	public static void main(String[] args) {
