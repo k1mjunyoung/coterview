@@ -32,6 +32,7 @@ public class PGM120812 {
 			for (int j = 0; j < count.length; j++) {
 				if (count[j] == counter) {
 					answer = -1;
+					continue;
 				}
 				if (count[j] > counter) {
 					answer = j;
