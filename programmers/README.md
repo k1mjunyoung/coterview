@@ -14,13 +14,17 @@
      * 링크 : https://school.programmers.co.kr/learn/courses/30/lessons/120802
      * */
     public class Main {
-        
-        public static int solution(int a, int b){
-            return a + b;
-        }
-        
+
         public static void main(String[] args) {
-            System.out.println(solution(1, 2) == 3);
+            Solution sol = new Solution();
+            System.out.println(sol.solution(10));
+	    }
+
+        static class Solution {
+            public int[] solution(int n) {
+                int[] answer = {};
+                return answer;
+            }
         }
     }
     ```
