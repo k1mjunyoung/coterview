@@ -15,9 +15,9 @@ public class PGM120815 {
 	static class Solution {
 		public int solution(int n) {
 			final int FIXED_PIECE = 6;
-			int gcd = getLcm(n, FIXED_PIECE);
+			int lcm = getLcm(n, FIXED_PIECE);
 
-			int answer = gcd / FIXED_PIECE;
+			int answer = lcm / FIXED_PIECE;
 			return answer;
 		}
 
